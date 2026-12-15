@@ -4,7 +4,7 @@ A small experimental Python utility for Windows that attempts to read and change
 
 ## Overview
 
-Debounce is the filtering of rapid electrical transitions produced by a mechanical switch. Lowering it may allow more switch transitions to register, but does not guarantee double-clicking or higher CPS. This utility sends configuration commands to the mouse itself; it does not inject clicks, intercept input, modify Windows mouse settings, flash firmware, or need to stay running afterward.
+This utility sends configuration commands to the mouse itself, it does not inject clicks, intercept input, modify Windows mouse settings, flash firmware, or need to stay running afterward.
 
 ## Compatibility
 
